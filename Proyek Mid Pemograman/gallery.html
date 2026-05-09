@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Qatrunada Gyan Ramadhana</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Menggunakan font Poppins agar tetap satu vibe dengan Home -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-white">
+
+    <!-- Header / Navigasi (Sama dengan Index namun dengan class dark-nav) -->
+    <header class="main-header dark-nav">
+        <div class="container header-container">
+            <h1 class="logo">Qatrunada Gyan R.</h1>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="contact.html" class="btn-primary talk-btn">Let's Talk</a>
+        </div>
+    </header>
+
+    <!-- Section Gallery -->
+    <section class="gallery-section">
+        <div class="container">
+            <h2 class="section-heading">My Gallery</h2>
+            <p class="section-sub">Koleksi Foto Random</p>
+            
+            <!-- Grid Foto Sesuai List Gambar -->
+            <div class="gallery-grid">
+                <!-- Item 1: Arya pop cat -->
+                <div class="gallery-item">
+                    <div class="placeholder-box">
+                        <img src="Arya pop cat.jpg" alt="Arya pop cat">
+                    </div>
+                    <div class="item-info">Arya Pop Cat</div>
+                </div>
+
+                <!-- Item 2: Evanescia pfp -->
+                <div class="gallery-item">
+                    <div class="placeholder-box">
+                        <img src="Evanescia pfp.jpg" alt="Evanescia pfp">
+                    </div>
+                    <div class="item-info">Evanescia PFP</div>
+                </div>
+
+                <!-- Item 3: Fern Borgar GIF -->
+                <div class="gallery-item">
+                    <div class="placeholder-box">
+                        <img src="sho WEE!!!.jpg" alt="Sho">
+                    </div>
+                    <div class="item-info">Sho WEE!!!</div>
+                </div>
+
+                <!-- Item 4: Herta -->
+                <div class="gallery-item">
+                    <div class="placeholder-box">
+                        <img src="Herta.jpg" alt="Herta">
+                    </div>
+                    <div class="item-info">Herta</div>
+                </div>
+
+                <!-- Item 5: Raiden Shogun Ei GIF -->
+                <div class="gallery-item">
+                    <div class="placeholder-box">
+                        <img src="sticker whatsapp cute _ Pantauin aja dlu___.jpg" alt="Nahida">
+                    </div>
+                    <div class="item-info">Nahida</div>
+                </div>
+
+                <!-- Item 6: sticker whatsapp cute -->
+                <div class="gallery-item">
+                    <div class="placeholder-box">
+                        <img src="meme stiker anime.jpg" alt="Herta Meme">
+                    </div>
+                    <div class="item-info">Herta Meme</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tombol Back to Top -->
+    <button id="backToTop" class="back-to-top" onclick="scrollToTop()">
+        <img src="assets/icon-up-arrow.png" alt="Back to Top">
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
